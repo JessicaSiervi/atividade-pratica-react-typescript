@@ -3,7 +3,7 @@ import { Home } from './pages/home'
 import { CadastrodeContato } from './pages/connecthub'
 import { ControleDeGastos } from './pages/moneyflow'
 import { TaskMaster} from './pages/taskmaster'
-import { Menu } from './components/Navbar'
+import { Menu } from './components/navbar'
 import { useEffect, useState } from 'react'
 export function App() {
     return (
@@ -11,9 +11,9 @@ export function App() {
             <Menu />
             <Routes>
                 <Route path='/' element={<Home />} />
-                <Route path='/todolist' element={< TaskMaster />} />
-                <Route path='/cadastro-de-contato' element={<CadastrodeContato />} />
-                <Route path='/controle-de-gastos' element={<ControleDeGastos />} />
+                <Route path='/taskmaster' element={< TaskMaster />} />
+                <Route path='/connecthub' element={< CadastrodeContato />} />
+                <Route path='/moneyflow' element={<ControleDeGastos />} />
                 
             </Routes>
         </BrowserRouter>

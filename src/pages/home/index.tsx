@@ -1,3 +1,4 @@
+import { NavLink } from "react-router-dom";
 import { Card } from "../../components/Card";
 
 export function Home() {
@@ -16,19 +17,19 @@ export function Home() {
           <Card
             title=" 🧾 TaskMaster"
             description="Gerencie suas tarefas diárias de forma simples."
-            path="/todolist"
+            path="/taskmaster"
           />
 
           <Card
             title=" 📞 ConnectHub"
             description="Cadastre e organize seus contatos."
-            path="/cadastro-de-contato"
+            path="/connecthub"
           />
 
           <Card
             title=" 💰 MoneyFlow"
             description="Controle suas entradas e saídas financeiras."
-            path="/controle-de-gastos"
+            path="/moneyflow"
           />
 
         </div>
@@ -37,3 +38,5 @@ export function Home() {
 
   );
 }
+
+<NavLink className='text-xs text-cyan-800 underline' to={'/contato'}></NavLink>
